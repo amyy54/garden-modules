@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "name": "nuclei",
+      "cmd": ["-target=<TARGET>"],
+      "sha256": "cf49e214a1563b228b5b643515f9ca7ce786c49f7c594acb8bcf2133f62f6c2c"
+    },
+    {
+      "name": "nikto",
+      "cmd": ["nikto.pl", "-host=<TARGET>"],
+      "sha256": "0a8e09d1be652ceaae80b8669967a6490df4b056a4a74d41e35ef3788361c592"
+    },
+    {
+      "name": "sqlmap",
+      "cmd": ["--batch", "--url=<TARGET>"],
+      "sha256": "64abede40e05f19281fdccb9f1b155abfc4418d1319efd1f5b9d2f9729ba5278"
+    },
+    {
+      "name": "sslyze",
+      "cmd": ["<TARGET>"],
+      "sha256": "f8cb8a3cfe888961574878b357b5d591dac72cf98866c977cd5df1d9fadb882e"
+    }
+  ]
+}

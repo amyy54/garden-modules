@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "name": "tests",
+      "sha256": "518faeb5d29c59ec2883939993fa7207fc911fa22543a77348ddba0ff7e0da41"
+    },
+    {
+      "name": "net",
+      "sha256": "3aa94b83d5b288ef2101197b0a8799838c90a0e43c7c632c9d46a53784f4987d"
+    },
+    {
+      "name": "web",
+      "sha256": "0bb013afc8d0b3bf15d63177a3dc416221c53f81616bf24bcf929e346288d405"
+    }
+  ]
+}

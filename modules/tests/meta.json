@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "name": "hello",
+      "cmd": ["echo", "hello", "<TARGET>"],
+      "sha256": "0da5621a8118d7aaef8036e81381bfef81b6b1ed9d6e7f396eb8c6fb01bb868f"
+    }
+  ]
+}

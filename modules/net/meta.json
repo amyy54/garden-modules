@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "modules": [
+    {
+      "name": "nmap",
+      "cmd": ["nmap", "-T5", "-sV", "<TARGET>"],
+      "sha256": "5ce2c5709348551765ff2422d9feb14690a2a03bfecbcf4a83058112a156981f"
+    },
+    {
+      "name": "ssh_audit",
+      "cmd": ["ssh-audit", "<TARGET>"],
+      "sha256": "a35c8b51afb9a6b71f0fc30513b858f76646e4d327824c985f106bfea139835e"
+    },
+    {
+      "name": "shodan",
+      "cmd": ["bash", "-c", "shodan init <api_key> && shodan host <TARGET>"],
+      "sha256": "add0553c815101cb4e57e855a38224b598ca3fec0762e37d7f4eb40e4981beee"
+    }
+  ]
+}
